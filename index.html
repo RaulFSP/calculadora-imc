@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>IMC</title>
+</head>
+
+<body>
+    <header>
+        <div class="display-header">
+            <h1>Calculador de IMC</h1>
+
+        </div>
+    </header>
+    <main>
+        <section class="display-form">
+            <form method="post" id="form-imc">
+                <fieldset>
+                    <legend>Informações</legend>
+                    <div class="form-group">
+                        <label for="peso">Peso</label>
+                        <input type="number" step="0.01" required name="peso">
+                    </div>
+                    <div class="form-group">
+                        <label for="altura">Altura</label>
+                        <input type="number" step="0.01" required name="altura">
+                    </div>
+                </fieldset>
+                <div class="button-group">
+                    <button type="reset">Limpar</button>
+                    <button type="submit">Calcular</button>
+
+                </div>
+            </form>
+        </section>
+        <section class="display-result">
+
+            <p>IMC: <span id="show-imc"></span></p>
+
+
+            <p>Categoria: <span id="show-categoria"></span></p>
+
+
+        </section>
+    </main>
+    <script src="./index.js"></script>
+</body>
+
+</html>
